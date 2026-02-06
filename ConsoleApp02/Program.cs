@@ -187,6 +187,39 @@ namespace ConsoleApp02
 
             #endregion
 
+
+            #region Question04
+
+            //int temperature =35;
+
+            //string weatherAdvice =
+            //    temperature < 0 ? weatherAdvice = "Freezing! Stay indoors" :
+            //    temperature < 15 ? weatherAdvice = "Cold. Wear a jacket" :
+            //    temperature < 25 ? weatherAdvice = "Pleasant Weather" :
+            //    temperature < 35 ? weatherAdvice = "Warm. Stay hydrated" : weatherAdvice = "Hot! Avoid sun exposure";
+
+            //Console.WriteLine(weatherAdvice);
+
+
+            ///* When to use each?
+
+            //     Use ternary when:
+
+            //    Condition is simple
+
+            //    One-line assignment
+            // */
+
+            ///* Use if-else when:
+
+            //    Logic is complex
+
+            //    Multiple operations are needed
+
+            //    Readability is important
+            // */
+            #endregion
+
         }
     }
 }
