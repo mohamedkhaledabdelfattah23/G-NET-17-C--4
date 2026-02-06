@@ -227,6 +227,85 @@ namespace ConsoleApp02
             // I Do not Know
             #endregion
 
+
+
+            #region Question06
+
+
+            int[] scores = { 85, 42, 91, 67, 55, 78, 39, 88, 72, 95, 60, 48 };
+
+            ////(a) Find and display all failing scores (below 50)
+
+            //foreach (int i in scores)
+            //{
+            //    if (i < 50)
+            //    {
+            //        Console.Write(i);
+            //        Console.WriteLine("  failing scores");
+            //    }
+            //}
+
+            ////(b) Find the first score above 90 and stop searching immediately
+
+
+            //foreach (int i in scores)
+            //{
+            //    if (i > 90 )
+            //    {
+            //        Console.Write(i);
+            //        break;
+
+            //    }
+            //}
+
+            ////(c) Calculate the class average, excluding any scores below 40(considered absent)
+
+            //int sum = 0;
+            //int count = 0;
+
+            //foreach (int i in scores)
+            //{
+            //    if (i >= 40)
+            //    {
+            //        sum += i;
+            //        count++;
+            //    }
+            //}
+            //Console.WriteLine($"Average = {sum / count}");
+
+
+
+            ////(d) Count how many students scored in each grade range:
+            //int A = 0, B = 0, C = 0, D = 0, F = 0;
+            //foreach (int i in scores)
+            //{
+                
+            //    if (i >= 90)
+            //    {
+            //        A++;
+            //    }
+            //    else if (i >= 80)
+            //    {
+            //        B++;
+            //    }
+            //    else if(i >= 70)
+            //    {
+            //        C++;
+            //    }
+            //    else if(i >= 60)
+            //    {
+            //        D++;
+            //    }
+            //    else
+            //    {
+            //        F++;
+            //    }
+            //}
+
+            //Console.WriteLine($"A :{A} , B :{B} , C :{C} , D :{D} , F :{F}");
+
+            #endregion
+
         }
     }
 }
