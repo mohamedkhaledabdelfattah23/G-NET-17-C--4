@@ -83,7 +83,7 @@ namespace ConsoleApp02
 
 
             #region Question02
-            
+
             //Console.Write("Enter your age : ");
             //int age = int.Parse(Console.ReadLine());
 
@@ -134,6 +134,55 @@ namespace ConsoleApp02
 
 
 
+
+
+            #endregion
+
+
+            #region Question03
+
+            //string fileExtension = ".pdf";
+
+            //// (a)
+
+            ////switch (fileExtension)
+            ////{
+            ////    case ".pdf":
+            ////        Console.WriteLine("PDF Document");
+            ////        break;
+            ////    case ".docx" or ".doc":
+            ////        Console.WriteLine("word Document");
+            ////        break;
+            ////    case ".xIsx" or ".xIs":
+            ////        Console.WriteLine("Excel Spreadsheet");
+            ////        break;
+            ////    case ".jpg" or ".png" or ".gif":
+            ////        Console.WriteLine("Image File");
+            ////        break;
+            ////    default:
+            ////        Console.WriteLine("Unknown");
+            ////        break;
+            ////}
+
+
+
+
+
+
+
+            //// (b)
+
+            ////string fileType = fileExtension switch
+            ////{
+            ////    ".pdf" => "PDF Document",
+            ////    ".docx" or ".doc" => "word Document",
+            ////    ".xIsx" or ".xIs" => "Excel Spreadsheet",
+            ////    ".jpg" or ".png" or ".gif" => "Image File",
+
+            ////    _ => "Unknown"
+
+            ////};
+            ////Console.WriteLine(fileType);
 
 
             #endregion
