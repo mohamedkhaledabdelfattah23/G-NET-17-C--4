@@ -9,7 +9,7 @@ namespace ConsoleApp02
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            //Console.WriteLine("Hello, World!");
             #region Question01
 
             //////string productList = "";
@@ -27,15 +27,15 @@ namespace ConsoleApp02
 
 
             //////(b) Rewrite this code using StringBuilder to be more efficient.
-            
-            
+
+
 
             //StringBuilder productList = new StringBuilder();
 
             //for (int i = 1;i <= 5000; i++)
             //{
             //    productList.Append("PROD-" + i.ToString());
-                
+
             //}
 
 
@@ -69,12 +69,70 @@ namespace ConsoleApp02
             //for (int i = 1; i <= 5000; i++)
             //{
             //    productList02 += "PROD-" + i + ",";
-               
+
 
             //}
             //sw2.Stop();
 
             //Console.WriteLine($"string Time : {sw2.ElapsedMilliseconds}ms");
+
+
+
+            #endregion
+
+
+
+            #region Question02
+            
+            //Console.Write("Enter your age : ");
+            //int age = int.Parse(Console.ReadLine());
+
+            //Console.Write("Enter day (1 - 7) : ");
+            //int day = int.Parse(Console.ReadLine());
+
+            //Console.Write("student ID ? (yes/no) :");
+            //bool studentId = Console.ReadLine() =="yes";
+
+            //double price = 0.00;
+            //string breakdown = "";
+
+            //if (age < 5)
+            //{
+            //    price = 0;
+            //    breakdown = "this ticket is free";
+
+            //}
+            //else if (age <= 12)
+            //{
+            //    price = 30;
+            //}
+            //else if (age <= 59)
+            //{
+            //    price = 50;
+            //}
+            //else
+            //{
+            //    price = 25;
+            //}
+
+            //if(age >= 5 && (day == 6 || day == 7))
+            //{
+            //    price += 10;
+            //    breakdown += "\nWeekend surcharge +10";
+
+            //}
+
+            //if(studentId == true)
+            //{
+            //    price = price * 0.20;
+            //    breakdown += "\nStudent discount 20%";
+            //}
+
+
+            //Console.WriteLine($"full price : {price}LE");
+            //Console.WriteLine(breakdown);
+
+
 
 
 
